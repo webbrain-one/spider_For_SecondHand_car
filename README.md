@@ -1,5 +1,7 @@
+
+
 # spider_For_SecondHand_car
-有3个爬虫，分别是是瓜子二手车、人人车、优信二手车。</br>
+有3个爬虫，分别是瓜子二手车、人人车、优信二手车。</br>
 另有Scrapy版本，欢迎参考[优信二手车Scrapy爬虫](https://github.com/yaleimeng/Scrapy_Projects/tree/master/YouXin)
 
 
